@@ -1,0 +1,31 @@
+Welcome to the DiabetesEase-Pro wiki!
+
+# DiabeteEase Pro Project Wiki
+
+1. [Introduction](#introduction)
+2. [Getting Started](#getting-started)
+   - [Installation Guide](#installation-guide)
+   - [User Guide](#user-guide)
+   - [Developer Guide](#developer-guide)
+3. [Key Features](#key-features)
+4. [Contributing](#contributing)
+   - [Contribution Guidelines](#contribution-guidelines)
+   - [Code of Conduct](#code-of-conduct)
+5. [Roadmap](#roadmap)
+6. [Testing and Quality Assurance](#testing-and-quality-assurance)
+7. [License](#license)
+8. [Acknowledgments](#acknowledgments)
+9. [Contact](#contact)
+10. [Support and Community](#support-and-community)
+   - [Community Guidelines](#community-guidelines)
+   - [Feedback and Survey](#feedback-and-survey)
+11. [Resources](#resources)
+   - [External Dependencies](#external-dependencies)
+   - [API Documentation](#api-documentation)
+12. [Changelog](#changelog)
+13. [Media and Screenshots](#media-and-screenshots)
+14. [Project Documentation](#project-documentation)
+15. [Appendices](#appendices)
+   - [Appendix A: Glossary](#appendix-a-glossary)
+   - [Appendix B: FAQs](#appendix-b-faqs)
+
