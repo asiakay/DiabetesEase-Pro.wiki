@@ -11,7 +11,7 @@ Welcome to the DiabetesEase-Pro wiki!
 4. [Contributing](#contributing)
    - [Contribution Guidelines](#contribution-guidelines)
    - [Code of Conduct](#code-of-conduct)
-5. [Roadmap](#roadmap)
+5. [Roadmap](https://github.com/asiakay/DiabetesEase-Pro/wiki/roadmap)
 6. [Testing and Quality Assurance](#testing-and-quality-assurance)
 7. [License](#license)
 8. [Acknowledgments](#acknowledgments)
