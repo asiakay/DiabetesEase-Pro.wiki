@@ -42,7 +42,7 @@
 
 - [ ] **Backend Development** (Duration: 8 weeks)
   - Set up server infrastructure and databases.
-  - Develop APIs for user registration and authentication.
+  - [Develop APIs for user registration and authentication](https://chat.openai.com/share/d9e96dc3-be63-4719-9a2d-a308c4593138).
 
 - [ ] **Frontend Development** (Duration: 10 weeks)
   - Implement user interfaces based on finalized designs.
