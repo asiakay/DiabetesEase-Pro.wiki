@@ -49,7 +49,7 @@
   - Integrate real-time glucose level monitoring.
 
 - [ ] **Meal Planning Feature** (Duration: 12 weeks)
-  - Develop personalized meal planning algorithms.
+  - [Develop personalized meal planning algorithms](https://chat.openai.com/share/275c9bcc-baa6-45be-a010-39df850da10e).
   - Implement grocery list generation.
 
 - [ ] **Exercise Planning Feature** (Duration: 10 weeks)
